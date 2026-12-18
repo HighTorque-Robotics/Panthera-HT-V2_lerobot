@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=71"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lerobot_robot_panthera_v2"
+version = "0.1.0"
+description = "Isolated LeRobot plugin for the Panthera-HT V2 motor SDK"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["lerobot>=0.7,<0.8"]
+
+[project.optional-dependencies]
+sdk = ["numpy>=2,<3", "pin>=3.0", "pyyaml>=6,<7", "scipy>=1.14,<2"]
+test = ["pytest>=8", "pyyaml>=6,<7"]
+
+[project.scripts]
+panthera-v2-check = "lerobot_robot_panthera_v2.check:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

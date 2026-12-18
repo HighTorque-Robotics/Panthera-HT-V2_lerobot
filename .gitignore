@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+.vscode/
+.idea/
+.DS_Store
+.env
+/outputs/
+/datasets/
+/panthera_v2_demo/
+/Panthera-HT_lerobot_dataset/
